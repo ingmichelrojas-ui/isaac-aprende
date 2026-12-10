@@ -1,0 +1,14 @@
+ISAAC APRENDE - Como obtener el APK (gratis, sin instalar nada en tu PC)
+
+1. Crea una cuenta gratis en https://github.com (si no tienes).
+2. Crea un repositorio nuevo (boton "New") llamado isaac-aprende.
+3. Sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github)
+   con "Add file > Upload files". Si no puedes subir .github, crea el archivo
+   .github/workflows/android.yml desde la web y pega su contenido.
+4. Ve a la pestana "Actions", elige "Crear APK" y pulsa "Run workflow".
+5. Cuando termine (unos 5-8 minutos), entra a esa ejecucion y descarga
+   "isaac-aprende-apk" (es un .zip con app-debug.apk dentro).
+6. Pasa el APK al celular. Al abrirlo, Android pide permitir "instalar apps
+   desconocidas": acepta y listo.
+
+Para cambiar el juego edita www/index.html y vuelve a ejecutar el paso 4.
